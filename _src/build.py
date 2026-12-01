@@ -727,7 +727,7 @@ def footer():
     </div>
     <p style="font-size:13px;line-height:2;margin-bottom:28px">Serrurier par arrondissement : {arr}</p>
     <div class="foot-bottom">
-      <span>© <span id="year">{TODAY[:4]}</span> Shopta Serrure. Tous droits réservés.</span>
+      <span>© <span id="year">{TODAY[:4]}</span> Shopta Serrure. Tous droits réservés. · Site réalisé par <a href="https://nextvaluedigital.com/" target="_blank" rel="noopener">Next Value Digital</a></span>
       <nav><a href="/mentions-legales/">Mentions légales</a><a href="/politique-confidentialite/">Confidentialité</a><a href="/plan-du-site/">Plan du site</a><button type="button" class="link-btn" data-open-consent>Gestion des cookies</button></nav>
     </div>
   </div>
