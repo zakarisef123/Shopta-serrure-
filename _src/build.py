@@ -794,6 +794,15 @@ gtag('consent','default',{{ad_storage:'denied',analytics_storage:'denied',ad_use
   if(window.SS_CONSENT==='granted')window.ssLoadTags();
 }})();
 </script>
+<!-- Clixtell Tracking Code -->
+<script type='text/javascript'>
+var script=document.createElement('script');
+var prefix=document.location.protocol;
+script.async=true;script.type='text/javascript';
+var target=prefix + '//scripts.clixtell.com/track.js';
+script.src=target;var elem=document.head;
+elem.appendChild(script);
+</script>
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="robots" content="{robots}, max-image-preview:large">
