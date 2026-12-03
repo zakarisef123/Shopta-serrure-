@@ -13,6 +13,18 @@
   status = 404
   force = true
 
+# Anciennes pages de villes retirées (Val-d'Oise, Yvelines, Bordeaux) : redirection permanente vers la liste.
+# Sans « force », ces règles ne s'appliquent qu'aux pages qui n'existent plus : les villes conservées restent servies.
+[[redirects]]
+  from = "/villes/*"
+  to = "/villes/"
+  status = 301
+
+[[redirects]]
+  from = "/depannage/:service/*"
+  to = "/depannage/:service/"
+  status = 301
+
 # CSS et JS : versionnés par ?v=<empreinte>, donc mis en cache longtemps sans risque
 [[headers]]
   for = "/assets/css/*"

@@ -197,15 +197,12 @@ SSD = [  # Seine-Saint-Denis (93)
     ("Saint-Ouen-sur-Seine", 48.9116, 2.3339),
 ]
 
-# Val-d'Oise (95) et Yvelines (78) : toutes les communes, générées depuis _src/communes.json
+# Zones limitées à Clichy, Paris et la proche banlieue réellement desservie
 
 DEPTS = {
     "75": ("Paris", "Paris (75)"),
     "92": ("Hauts-de-Seine", "Hauts-de-Seine (92)"),
     "93": ("Seine-Saint-Denis", "Seine-Saint-Denis (93)"),
-    "95": ("Val-d'Oise", "Val-d'Oise (95)"),
-    "78": ("Yvelines", "Yvelines (78)"),
-    "33": ("Gironde", "Bordeaux et alentours (33)"),
 }
 
 # ---------------------------------------------------------------------------
